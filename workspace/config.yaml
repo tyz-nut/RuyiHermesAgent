@@ -1,0 +1,12 @@
+# 硅基流动 (SiliconFlow) — OpenAI 兼容 API
+# key 从 workspace/.env 的 OPENAI_API_KEY 读取
+# base_url 从 workspace/.env 的 OPENAI_BASE_URL 读取
+model:
+  provider: custom
+  default: Qwen/Qwen3-32B
+
+platforms:
+  api_server:
+    port: 8642
+    enabled: true
+mcp_servers: {}
